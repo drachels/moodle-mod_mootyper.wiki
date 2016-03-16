@@ -8,4 +8,4 @@ MooTyper currently supports two keyboard layouts. English US and Slovenian:
 
 <h3>Additional layouts</h3>
 <p>Additional keyboard layouts can also be implemented. You have to create two files - [YourLayout].php and [YourLayout].js, both must have the same name except file extension. Then reprogram some javascript functions in [YourLayout].js file to fit your keyboard behavior. Some programming knowledge is required. If you are having problems contact me.</p>
-<a href="https://github.com/drachels/moodle_mod_mootyper/wiki">Go Back</a>
+<a href="https://github.com/drachels/moodle-mod_mootyper/wiki">Go Back</a>
