@@ -10,5 +10,5 @@ So for example index.php file must be located in</p>
 go to Site Administration -> Notifications and click the Update button.</p>
 
 <p>For additional information about installing new plugins please visit: <br>
-<a href="http://docs.moodle.org/22/en/Installing_plugins" target="_blank">Moodle docs: Installing plugins</a></p>
+<a href="http://docs.moodle.org/27/en/Installing_plugins" target="_blank">Moodle docs: Installing plugins</a></p>
 <a href="https://github.com/drachels/moodle-mod_mootyper/wiki">Go Back</a>
